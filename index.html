@@ -6052,7 +6052,7 @@ const FORERUNNER_UNITS = [
   // Infantry Squads and Teams
 
 {
-  name: "Sentinel Swarm",
+  name: "Aggressor Sentinel Swarm",
   type: "Infantry",
   allowedVeterancy: ["Inexperienced", "Regular"],
   costs: {
@@ -6086,6 +6086,85 @@ const FORERUNNER_UNITS = [
       "Energy Shield Modules": {
         cost: 2,
         grantsRule: "Energy Shields"
+      }
+    },
+
+    weaponReplacements: {
+      "Heatwaves": {
+        max: 4,
+        cost: 3,
+        replaces: "Sentinel Beam",
+        grants: "Heatwave"
+      }
+    },
+
+    ncoReplacement: {
+      options: [
+        "Sentinel Beam",
+        "Heatwave"
+      ],
+      costs: {
+        "Sentinel Beam": 0,
+        "Heatwave": 3
+      }
+    }
+  }
+},
+{
+  name: "Regulator Sentinel Swarm",
+  type: "Infantry",
+  allowedVeterancy: ["Inexperienced", "Regular"],
+  costs: {
+    Inexperienced: 40,
+    Regular: 55
+  },
+  baseMen: 5,
+  maxMen: 11,
+
+  weapons: [
+    { name: "Sentinel Beam" }
+  ],
+
+  specialRules: [
+    "Automaton",
+    "Stubborn",
+    "Flight",
+    {
+      name: "Core Overload",
+      description: "When the last model in this unit is destroyed, if any enemy units are within 3\" of that model's position, roll a D6. On a 5+, each enemy unit receives 1 Pin marker."
+    }
+  ],
+
+  options: {
+    extraMenCost: {
+      Inexperienced: 8,
+      Regular: 11
+    },
+
+    squadUpgrades: {
+      "Energy Shield Modules": {
+        cost: 2,
+        grantsRule: "Energy Shields"
+      }
+    },
+
+    weaponReplacements: {
+      "Shock Rifles": {
+        max: 10,
+        cost: 2,
+        replaces: "Sentinel Beam",
+        grants: "Shock Rifle"
+      }
+    },
+
+    ncoReplacement: {
+      options: [
+        "Sentinel Beam",
+        "Shock Rifle"
+      ],
+      costs: {
+        "Sentinel Beam": 0,
+        "Shock Rifle": 2
       }
     }
   }
