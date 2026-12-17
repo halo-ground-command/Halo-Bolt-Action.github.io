@@ -3566,17 +3566,25 @@ const UNSC_VEHICLES = [
       "All-Terrain"
     ]
   },
-  {
-    name: "M88 Bison",
-    type: "Armoured Car",
-    forceOrgSlot: "transport",
-    allowedVeterancy: ["Inexperienced", "Regular", "Veteran"],
-    costs: { Inexperienced: 56, Regular: 70, Veteran: 84 },
-    weapons: [],
-    damageValue: "7+ (Armoured Car)",
-    transportCapacity: 15,
-    specialRules: []
-  },
+{
+  name: "M88 Bison",
+  type: "Armoured Car",
+  forceOrgSlot: "transport",
+  allowedVeterancy: ["Inexperienced", "Regular", "Veteran"],
+  costs: { Inexperienced: 56, Regular: 70, Veteran: 84 },
+  weapons: [],
+  damageValue: "7+ (Armoured Car)",
+  transportCapacity: 15,
+  specialRules: [],
+  options: {
+    weaponUpgrades: {
+      "Turret-mounted MMG": {
+        cost: 15,
+        addsWeapon: "Turret-mounted MMG"
+      }
+    }
+  }
+},
 {
   name: "M650 Mastodon",
   type: "Armoured Car",
